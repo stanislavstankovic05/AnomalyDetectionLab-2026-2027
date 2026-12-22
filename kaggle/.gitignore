@@ -1,0 +1,5 @@
+data.csv
+*.zip
+comp1/output/rebuild/
+__pycache__/
+.DS_Store
